@@ -71,6 +71,8 @@ if [[ "${WRT_PROFILE^^}" == "PLUS" ]]; then
 	# 分区扩容与网络唤醒：源码仅 PLUS 版拉取，PURE 纯净版不集成
 	UPDATE_PACKAGE "partexp" "sirpdboy/luci-app-partexp" "main"
 	UPDATE_PACKAGE "viking" "ones20250/packages" "main" "" "luci-app-timewol luci-app-wolplus luci-app-wolultra"
+	# OAF 应用过滤（儿童管控）：仅 PLUS 版拉取，v7.0.1 试编，验证 6.18 内核能否编译
+	UPDATE_PACKAGE "open-app-filter" "destan19/OpenAppFilter" "v7.0.1" "" "luci-app-appfilter oaf"
 fi
 
 #UPDATE_PACKAGE "mosdns" "sbwml/luci-app-mosdns" "v5" "" "v2dat"
